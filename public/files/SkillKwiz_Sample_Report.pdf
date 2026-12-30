@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 934 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(SkillKwiz - Candidate Skill Assessment Report) Tj
+/F1 11 Tf
+0 -26 Td
+(Sample Report | Generated for Demonstration Purposes) Tj
+0 -36 Td
+/F1 14 Tf
+(Candidate Summary) Tj
+/F1 11 Tf
+0 -20 Td
+(Organization: SkillKwiz Verified Testing Center) Tj
+0 -17 Td
+(Location: Bangalore, India) Tj
+0 -17 Td
+(Assessment Status: Verified & Completed) Tj
+0 -17 Td
+(Overall Percentile Score: 85 / 100) Tj
+0 -32 Td
+/F1 14 Tf
+(Evaluated Skills) Tj
+/F1 11 Tf
+0 -20 Td
+(- C# Programming: 86%  \(Proficient\)) Tj
+0 -17 Td
+(- Java Development: 84%  \(Proficient\)) Tj
+0 -17 Td
+(- SQL & Databases: 85%  \(Proficient\)) Tj
+0 -32 Td
+/F1 14 Tf
+(Authentication & Integrity) Tj
+/F1 11 Tf
+0 -20 Td
+(Identity Verification: Biometric & Government ID Verified) Tj
+0 -17 Td
+(Proctoring Environment: Secure Content-Aware Center) Tj
+0 -40 Td
+/F1 10 Tf
+(SkillKwiz - 5th Block, Jayanagar, Bangalore 560041 | info@skillkwiz.com | +91-9740377330) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1295
+%%EOF
